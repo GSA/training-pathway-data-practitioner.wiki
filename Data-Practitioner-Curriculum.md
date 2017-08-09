@@ -1,0 +1,22 @@
+### Training Pathway
+#### Base Courses (complete all)
+* Intro to Statistics
+* Intro to Programming with Python & R
+* Into to Modeling
+
+#### Specializations (choose one)
+* Data Visualization
+   * Intro to JavaScript
+   * Intro to C3.js
+   * Intro to D3.js
+* Data Engineering
+   * Intro to Data Structures
+   * Intro to Data cleaning
+   * Intro to Data Processing and Pipelining
+   * Writing APIs 
+   * Modeling
+* Business Dev
+   * Review Economics
+   * Business statistics
+   * Linear Regression with GUI tools
+   * Business use-cases for ML
