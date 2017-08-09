@@ -2,7 +2,9 @@
 #### Base Courses (complete all)
 * Intro to Statistics
 * Intro to Programming with Python & R
-* Into to Modeling
+* Intro to Modeling
+* Data Storytelling
+* Presenting Data
 
 #### Specializations (choose one)
 * Data Visualization
@@ -20,3 +22,7 @@
    * Business statistics
    * Linear Regression with GUI tools
    * Business use-cases for ML
+
+
+
+Analytics???
