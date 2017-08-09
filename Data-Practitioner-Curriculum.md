@@ -1,4 +1,5 @@
 ### Training Pathway
+*Note: Each course should be broken down in to 1.5 hour sessions.
 #### Base Courses (complete all)
 * Intro to Statistics
 * Intro to Programming with Python & R
